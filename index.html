@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+
+      .container {
+        display: flex;
+        width: 100vw;
+      }
+      .section {
+        display: flex;
+        height: 100vh;
+        width: 50vw;
+        flex-direction: column;
+        justify-content: center;
+        text-align: center;
+
+        border: 2px;
+        border-color: black;
+        border-style: solid;
+      }
+
+      .content {
+        margin: 0.25em;
+      }
+
+      #button {
+        margin-left: auto;
+        margin-right: auto;
+        height: 3em;
+        width: 10em;
+        font-size: 1.5rem;
+      }
+
+      #button-div {
+        font-family: sans-serif;
+        margin-left: auto;
+        margin-right: auto;
+        border: 1px solid #767676;
+        height: 3em;
+        width: 10em;
+        font-size: 1.5rem;
+        background-color: #efefef;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>this is (not) a button</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="section">
+        <h1 class="content">this is not a button</h1>
+        <h1 class="content">↓</h1>
+        <div class="content" id="button-div">button</div>
+      </div>
+      <div class="section">
+        <h1 class="content">this is a button</h1>
+        <h1 class="content">↓</h1>
+        <button class="content" id="button">button</button>
+      </div>
+    </div>
+  </body>
+</html>
